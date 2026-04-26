@@ -1,0 +1,23 @@
+# C build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+ethyleno
+myproject
+test_runner
+
+# temporary test/data files
+*.tmp
+tmp/
+test_inventory.csv
+demo_inventory.csv
+*.log
+
+# editor/OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp
